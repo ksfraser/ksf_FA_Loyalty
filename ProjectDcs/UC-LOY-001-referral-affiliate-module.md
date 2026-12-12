@@ -1,6 +1,6 @@
 # UC-LOY-001 — Referral (Affiliate) Module
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000062
+@BABOK Related: UC-LOY-001, UAT--LOY-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Loyalty
 Imported as: Use Case (Mantis type: IDEA)
